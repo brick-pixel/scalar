@@ -1,5 +1,33 @@
 # @scalar/api-reference
 
+## 1.49.0
+
+### Minor Changes
+
+- [#8409](https://github.com/scalar/scalar/pull/8409): feat: lazy rendering
+
+### Patch Changes
+
+- [#8443](https://github.com/scalar/scalar/pull/8443): fix hash-prefixed basePath routing
+- [#8442](https://github.com/scalar/scalar/pull/8442): fix object schema descriptions in parameter rendering
+
+#### Updated Dependencies
+
+- **@scalar/api-client@2.38.1**
+  - [#8451](https://github.com/scalar/scalar/pull/8451): fix(api-client): default-close auth when not required
+
+- **@scalar/openapi-parser@0.25.4**
+  - [#8448](https://github.com/scalar/scalar/pull/8448): fix parser validation for unused path parameters
+
+- **@scalar/components@0.20.9**
+  - [#8453](https://github.com/scalar/scalar/pull/8453): refactor: remove @ts-expect-error from ScalarTextArea
+
+- **@scalar/agent-chat@0.9.9**
+
+- **@scalar/oas-utils@0.10.7**
+
+- **@scalar/sidebar@0.8.9**
+
 ## 1.48.8
 
 ### Patch Changes

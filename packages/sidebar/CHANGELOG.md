@@ -1,5 +1,14 @@
 # @scalar/sidebar
 
+## 0.8.9
+
+### Patch Changes
+
+#### Updated Dependencies
+
+- **@scalar/components@0.20.9**
+  - [#8453](https://github.com/scalar/scalar/pull/8453): refactor: remove @ts-expect-error from ScalarTextArea
+
 ## 0.8.8
 
 ### Patch Changes

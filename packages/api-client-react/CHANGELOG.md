@@ -1,5 +1,14 @@
 # @scalar/api-client-react
 
+## 1.4.10
+
+### Patch Changes
+
+#### Updated Dependencies
+
+- **@scalar/api-client@2.38.1**
+  - [#8451](https://github.com/scalar/scalar/pull/8451): fix(api-client): default-close auth when not required
+
 ## 1.4.9
 
 ### Patch Changes
